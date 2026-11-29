@@ -1,4 +1,5 @@
 package com.example.university_db_app.model;
+
 import jakarta.persistence.Column;
 import jakarta.persistence.Entity;
 import jakarta.persistence.GeneratedValue;
@@ -28,4 +29,6 @@ public class Student {
 
     @Column(name = "email", nullable = false, unique = true, length = 100)
     private String email;
+
+    
 }
